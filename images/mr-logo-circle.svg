@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e1a"/>
+      <stop offset="100%" stop-color="#151b2e"/>
+    </linearGradient>
+    <clipPath id="circleClip">
+      <circle cx="200" cy="200" r="196"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#circleClip)">
+    <!-- Background -->
+    <circle cx="200" cy="200" r="200" fill="url(#bgGrad)"/>
+
+    <!-- Subtle grid accent -->
+    <g opacity="0.06" stroke="#ffffff" stroke-width="1">
+      <line x1="0" y1="130" x2="400" y2="130"/>
+      <line x1="0" y1="270" x2="400" y2="270"/>
+      <line x1="130" y1="0" x2="130" y2="400"/>
+      <line x1="270" y1="0" x2="270" y2="400"/>
+    </g>
+
+    <!-- Monogram: M in blue -->
+    <g fill="#5b6eea">
+      <path d="M108 275 L108 130 L138 130 L168 195 L198 130 L228 130 L228 275 L198 275 L198 190 L173 240 L163 240 L138 190 L138 275 Z"/>
+    </g>
+
+    <!-- R in orange -->
+    <g fill="#f2a541">
+      <path d="M212 130 
+               L268 130 
+               Q299 130 299 163 
+               Q299 190 275 197 
+               L303 275 
+               L270 275 
+               L245 200 
+               L242 200 
+               L242 275 
+               L212 275 
+               Z
+               M242 156 L242 176 L262 176 
+               Q273 176 273 166 
+               Q273 156 262 156 
+               Z"/>
+    </g>
+  </g>
+
+  <!-- Ring border matching site aesthetic -->
+  <circle cx="200" cy="200" r="196" fill="none" stroke="#3d4a6b" stroke-width="4"/>
+</svg>
